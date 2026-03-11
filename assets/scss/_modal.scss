@@ -15,7 +15,7 @@
         padding: var(--size-xl) var(--size-lg);
         background-color: var(--color-bright);
         border-radius: var(--size-lg);
-        max-width: 550px;
+        max-width: 750px;
         position: relative;
         margin: var(--size-lg);
         opacity: 0;
@@ -80,10 +80,14 @@
 
     &__button {
         width: max-content;
-        background-color: var(--color-dark);
+        background-color: var(--color-main);
+
+
+        color: var(--color-bright) !important;
+
 
         &:hover {
-            background-color: var(--color-main ) !important;
+            background-color: var(--color-dark) !important;
         }
     }
 }

@@ -14,8 +14,9 @@
         display: flex;
         width: 100%;
         justify-content: center;
+        align-items: center;
         gap: var(--size-sm);
-        padding: var(--size-sm);
+        // padding: var(--size-sm);
         max-height: calc(var(--size-xxl));
 
         & img {
@@ -25,17 +26,20 @@
         @include lg {
             justify-content: flex-end;
             gap: var(--size-xs);
-            padding: var(--size-xxs);
+            // padding: var(--size-xxs);
             max-height: var(--size-xl);
 
             & img {
-                max-width: 30%;
+                // max-width: 30%;
+                width: auto;
+                height: 100%;
             }
         }
     }
 
     &__logo {
         max-height: var(--size-lg);
+
     }
 
     &__content {
@@ -46,14 +50,14 @@
         justify-content: center;
         width: 100%;
 
-        gap: var(--size-md);
+        gap: var(--size-sm);
         color: var(--color-bright);
         position: relative;
         z-index: 1;
         // height: calc(100vh - (var(--size-lg) * 2));
         opacity: 1;
         visibility: visible;
-        padding-top: var(--size-lg);
+        // padding-top: var(--size-lg);
         transition:
             opacity 0.3s,
             visibility 0.3s;
@@ -226,7 +230,7 @@
         right: 0;
 
         z-index: 3;
-        bottom: var(--size-xxl);
+        bottom: var(--size-sm);
 
         * {
             color: var(--color-bright);

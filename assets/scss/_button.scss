@@ -18,6 +18,10 @@
     outline: none;
     cursor: pointer;
 
+    * {
+        transition: all 0.3s ease-in-out;
+    }
+
     &__text {
         font-weight: 700;
         // background: linear-gradient(90deg, #0d54c7 0%, #063975 100%);
